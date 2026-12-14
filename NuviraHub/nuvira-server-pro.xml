@@ -28,6 +28,8 @@ Needs a NuviraHub Pro licence key (see nuvirahub.dev; free for members of the Fo
   <PostArgs/>
   <Requires>A NuviraHub Pro licence key; the server checks it online at start-up and once a day (7 days of grace without Internet). Forward port 21116 UDP (and TCP for the WebSocket fallback) from the router to Unraid. To sign in to the web console from the Internet, put it behind an HTTPS reverse proxy: plain-HTTP logins are accepted only from the local network. Back up the Data folder: it holds the server's identity, which the apps pin, and the key of the address books.</Requires>
   <Changes>
+### 0.99.14 (2026-12-14)
+- Web client: Connect on an address book entry without a saved password puts its ID in the form and asks for the password, as the app does. Apps and server on the same number again (apps as 0.99.12): extract the new update zip into the updates folder, or Download and publish in the console.
 ### 0.99.13 (2026-12-08)
 - The web console says when a newer NuviraHub Pro server is out (top of the page and Settings → Updates), with a link to the update steps. A release for the server only is no longer shown as an error under client updates.
 ### 0.99.12 (2026-12-08)
