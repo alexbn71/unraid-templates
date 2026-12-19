@@ -28,6 +28,8 @@ Needs a NuviraHub Pro licence key (see nuvirahub.dev; free for members of the Fo
   <PostArgs/>
   <Requires>A NuviraHub Pro licence key; the server checks it online at start-up and once a day (7 days of grace without Internet). Forward port 21116 UDP (and TCP for the WebSocket fallback) from the router to Unraid. To sign in to the web console from the Internet, put it behind an HTTPS reverse proxy: plain-HTTP logins are accepted only from the local network. Back up the Data folder: it holds the server's identity, which the apps pin, and the key of the address books.</Requires>
   <Changes>
+### 0.99.18 (2026-12-19)
+- Two names for every computer: the console shows the address book name and the computer name (Sessions: Technician and Computer; Reports and CSV in separate columns; REST API computer_name and book_name). Web client installs as an app on Android behind a sign-in proxy. New apps 0.99.18 (Windows sign-out and sign-in during a session, reconnection on the local network without the server, fixes): extract the new update zip into the updates folder, or press Download and publish under Settings, Updates.
 ### 0.99.17 (2026-12-17)
 - Console: the last installation of updates is shown for Macs too; in Spanish the Devices table no longer has two "Estado" columns. Web client: the picture is right again at once after a network hiccup, and an address book entry without a saved password says why it asks for one. Relay: steps down when the system refuses large network buffers. New apps 0.99.17 (Windows key to the remote computer, a stalled direct connection hands over to the relay, many Mac fixes): extract the new update zip into the updates folder, or press "Download and publish" in the console.
 ### 0.99.16 (2026-12-14)
