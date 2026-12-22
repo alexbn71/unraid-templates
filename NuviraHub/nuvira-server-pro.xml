@@ -28,6 +28,8 @@ Needs a NuviraHub Pro licence key (see nuvirahub.dev; free for members of the Fo
   <PostArgs/>
   <Requires>A NuviraHub Pro licence key; the server checks it online at start-up and once a day (7 days of grace without Internet). Forward port 21116 UDP (and TCP for the WebSocket fallback) from the router to Unraid. To sign in to the web console from the Internet, put it behind an HTTPS reverse proxy: plain-HTTP logins are accepted only from the local network. Back up the Data folder: it holds the server's identity, which the apps pin, and the key of the address books.</Requires>
   <Changes>
+### 0.99.19 (2026-12-22)
+- Who may connect, by account and per address book (console Address books, Sharing; REST API /books/{id}/access); refusals in the session log. Web client shows what the person switched off; old recordings without sound play in Firefox; sessions no longer stay "requested". New apps 0.99.19 (drag files out of the session window, Linux HiDPI and scale changes, fixes): extract the new update zip into the updates folder, or press Download and publish under Settings, Updates.
 ### 0.99.18 (2026-12-19)
 - Two names for every computer: the console shows the address book name and the computer name (Sessions: Technician and Computer; Reports and CSV in separate columns; REST API computer_name and book_name). Web client installs as an app on Android behind a sign-in proxy. New apps 0.99.18 (Windows sign-out and sign-in during a session, reconnection on the local network without the server, fixes): extract the new update zip into the updates folder, or press Download and publish under Settings, Updates.
 ### 0.99.17 (2026-12-17)
