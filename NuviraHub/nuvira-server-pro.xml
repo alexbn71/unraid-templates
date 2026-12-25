@@ -28,6 +28,8 @@ Needs a NuviraHub Pro licence key (see nuvirahub.dev; free for members of the Fo
   <PostArgs/>
   <Requires>A NuviraHub Pro licence key; the server checks it online at start-up and once a day (7 days of grace without Internet). Forward port 21116 UDP (and TCP for the WebSocket fallback) from the router to Unraid. To sign in to the web console from the Internet, put it behind an HTTPS reverse proxy: plain-HTTP logins are accepted only from the local network. Back up the Data folder: it holds the server's identity, which the apps pin, and the key of the address books.</Requires>
   <Changes>
+### 0.99.22 (2026-12-25)
+- Server unchanged. Computer apps unchanged apart from the version number, now the same as the Android and iPhone apps (0.99.22: a remote phone's Back, Home and recent apps buttons, one-finger swipe and an orange frame around a remote phone; turning control off on Android keeps the accessibility permission; the shared Android phone stays awake during a session): publish the new update from Settings, Updates.
 ### 0.99.21 (2026-12-23)
 - Notifications of new support requests to the technicians who turn them on (e-mail over the SMTP settings below, ntfy, Telegram) and to the team's Slack, Discord or Teams channel, with a "Take and connect" link; console page Support queue. New apps 0.99.21 (the queue marks every new support request; Linux remote resolution and two-monitor fixes on X11, GNOME and KDE; removing NuviraHub quits the running app; fixes): extract the new update zip into the updates folder, or press Download and publish under Settings, Updates.
 ### 0.99.20 (2026-12-22)
